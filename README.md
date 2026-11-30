@@ -9,17 +9,23 @@ of Sunday 29 November 2026.
 
 ## The day's news in the image
 
-- **Spain votes in a snap election** - Pedro Sanchez's Socialists face
-  Feijoo's People's Party; polls point to the PP needing far-right Vox
-  to reach 176 of 350 seats.
-- **Afghanistan** - a blast beside a school in Kunar kills 10 students
-  and injures 110; dynamite was stored in the house next door.
-- **Ukraine war** - Russia says it downed 1,246 Ukrainian drones
-  overnight; Kyiv risks power and water cuts after strikes.
-- **Myanmar** - military airstrikes kill dozens, hitting a wedding
-  venue and a market.
+A newspaper front page with **41 stories**: a lead, 12 cards and 28
+one-line briefs, every item with a named source and a certainty label
+(OFFICIAL / CONFIRMED / REPORTED / CLAIM), a story-number index, a UTC
+timeline band and a DATE CHECK box naming what was excluded as other
+days' news.
 
-Sources checked on the day: Reuters, Al Jazeera, AP reporting.
+- **Lead - Spain's right wins a majority**: with 98% counted, PP 133
+  seats, Socialists 115, Vox 52 (185 together, past the 176 needed);
+  Sanchez concedes, ending eight years as prime minister.
+- Cards: Pakistan sends troops to Saudi Arabia; Russia's 1,246-drone
+  claim and strikes on Ukraine; Myanmar airstrikes kill 60+; two MSF
+  staff killed in Gaza; Kunar school blast (10 dead, 110 injured);
+  Sudan drone deaths; Georgia's EU rally; Swiss referendums; the
+  M5.0 Los Angeles earthquake; 1,000+ rescued off Crete; Eisenkot
+  ends coalition talks in Israel; measles deaths at a historic low.
+- Briefs 14-41 run from the Falklands tribunal and France's credit
+  outlook to the Qatar Grand Prix and Italy's Davis Cup win.
 
 ## How it runs
 

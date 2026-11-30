@@ -1,6 +1,9 @@
 // news-image-20261129 entry: writes the prepared news image to /output/entry.png
-// The image (entry.png.b64) sums up Sunday 29 November 2026:
-// Spain votes in a snap election, an Afghan school blast, Ukraine drone war, Myanmar airstrikes.
+// The image (entry.png.b64) sums up Sunday 29 November 2026 as a newspaper
+// front page: 41 stories, Spain's election result as the lead, 12 more cards
+// (Pakistan troops to Saudi, Ukraine, Myanmar, Gaza, Kunar, Sudan, Georgia,
+// Switzerland, Los Angeles quake, Crete, Israel, WHO measles) and 28 briefs,
+// every item with a source and a certainty label, plus a DATE CHECK box.
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
